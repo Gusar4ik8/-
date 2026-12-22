@@ -1,0 +1,8 @@
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\bin\Debug\Lab4_V4.exe
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\bin\Debug\Lab4_V4.pdb
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\obj\x86\Debug\Lab4_V4.csproj.AssemblyReference.cache
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\obj\x86\Debug\Lab4_V4.Form1.resources
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\obj\x86\Debug\Lab4_V4.csproj.GenerateResource.cache
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\obj\x86\Debug\Lab4_V4.csproj.CoreCompileInputs.cache
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\obj\x86\Debug\Lab4_V4.exe
+C:\Users\mojno\Downloads\Lab4_Variant4\Lab4_V4\obj\x86\Debug\Lab4_V4.pdb
